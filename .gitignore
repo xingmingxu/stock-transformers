@@ -44,6 +44,7 @@ yarn-error.log*
 .env.development
 .env.test
 .env.production
+.venv
 
 # Ignore debug files
 *.pid
